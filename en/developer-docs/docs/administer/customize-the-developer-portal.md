@@ -13,15 +13,15 @@ To customize the Developer Portal theme, follow the steps given below:
 
 2. In the left pane, click **Settings**.
 
-4. In the header, click the **Organization** list. This will open the organization level settings page.
+3. In the header, click the **Organization** list. This will open the organization level settings page.
 
-5. In the **API Management** tab, click **Devportal Theme**.
+4. In the **API Management** tab, click **Devportal Theme**.
 
     ![Access Devportal theme](../assets/img/administer/devportal-theme/access-devportal-theme.png){.cInlineImage-threeQuarter}
 
     Once you access the theme, you can customize the **Home** page, color theme, font, header and footer, logos, etc., by expanding the relevant sections.
 
-6. Make a change to the theme. For example, let's change the title on the **Home** page and the color theme.
+5. Make a change to the theme. For example, let's change the title on the **Home** page and the color theme.
 
     1. To update the title on the **Home** page, expand the **Home Page** section, and in the **Title** field, change the default text (for example, to `Try our APIs!`).
 
@@ -35,7 +35,7 @@ To customize the Developer Portal theme, follow the steps given below:
 
     5. To apply the changes to the Developer Portal, toggle the **Go Live** switch. To confirm that you want to go live with the changes, click **Enable** in the message that appears.
 
-7. Sign in to the [{{ product_name }} Developer Portal](https://devportal.choreo.dev).
+6. Sign in to the [{{ product_name }} Developer Portal](https://devportal.choreo.dev).
 
 The **Home** page will appear as it did in the preview.
 
