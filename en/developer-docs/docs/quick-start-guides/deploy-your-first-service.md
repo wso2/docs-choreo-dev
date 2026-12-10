@@ -66,6 +66,7 @@ Let's get started!
 
     !!! note
         The **{{ product_name }} GitHub App** requires:
+
         - Read and write access to code and pull requests.
         - Read access to issues and metadata.
 
