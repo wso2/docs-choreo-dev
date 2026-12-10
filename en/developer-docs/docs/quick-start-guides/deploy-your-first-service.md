@@ -29,7 +29,7 @@ For a video tutorial, check out [Deploy Your First Service with {{ product_name 
 Let's review the key files in the sample application:
 
 !!! note
-    The file paths are relative to `<{{ product_name }}-sample-book-list-service>/`.
+    The file paths are relative to `<choreo-sample-book-list-service>/`.
 | Filepath               | Description                                                                   |
 |------------------------|-------------------------------------------------------------------------------|
 | `app.mjs`              | The Node.js (JavaScript) service code.                                        |
@@ -76,7 +76,7 @@ Let's get started!
     | **Field**             | **Description**                  |
     |-----------------------|----------------------------------|
     | **Organization**      | Your GitHub account              |
-    | **Repository**        | {{ product_name }}-sample-book-list-service  |
+    | **Repository**        | choreo-sample-book-list-service  |
     | **Branch**            | main                             |
     | **Component Directory** | /                 |
 
